@@ -1,0 +1,421 @@
+[
+  {
+    "id": "leipzig",
+    "title": "Agency offer · EN",
+    "blurb": "Versus deal, plus-plus, no radius",
+    "email": "Subject: Offer – IRMIN VALE – Kesselwerk Nights, Leipzig – Sat 13 March\n\nHi Jonas,\n\nHope you're well. We'd love to have Irmin Vale close Kesselwerk Nights on Saturday 13 March.\n\nVenue: Kesselwerk, Leipzig (cap. 900)\nSet: 03:00–06:00 closing, 3h\nFee: €3,500 vs 70% of net door after costs, whichever is higher\nTravel: flights + hotel + ground on us (2 nights, 1 room), we book flights from AMS\nHospitality: dinner for 2, rider as per tech rider, +4 guest list\nDeposit: 50% on contract signature, balance by bank transfer 7 days after the show\nBooking fee: 10% paid by promoter on top\n\nWe'd like to announce on 1 February with the full lineup. Can you hold the date for us until Friday?\n\nBest,\nMara Lindqvist\nHalbtakt Kollektiv\nmara@halbtakt-kollektiv.de",
+    "memo": {
+      "language": "en",
+      "artist": {
+        "value": "Irmin Vale",
+        "quote": "Irmin Vale"
+      },
+      "eventName": {
+        "value": "Kesselwerk Nights",
+        "quote": "Kesselwerk Nights"
+      },
+      "date": {
+        "value": "2027-03-13",
+        "quote": "Saturday 13 March"
+      },
+      "city": {
+        "value": "Leipzig",
+        "quote": "Leipzig"
+      },
+      "country": {
+        "value": "Germany",
+        "quote": "Leipzig (cap. 900)"
+      },
+      "venue": {
+        "value": "Kesselwerk",
+        "quote": "Venue: Kesselwerk"
+      },
+      "capacity": {
+        "value": 900,
+        "quote": "cap. 900"
+      },
+      "setTime": {
+        "value": "03:00-06:00",
+        "quote": "Set: 03:00–06:00"
+      },
+      "setLength": {
+        "value": "3h",
+        "quote": "3h"
+      },
+      "billing": {
+        "value": "closing",
+        "quote": "close Kesselwerk Nights"
+      },
+      "dealType": {
+        "value": "versus",
+        "quote": "vs 70% of net door after costs, whichever is higher"
+      },
+      "feeAmount": {
+        "value": 3500,
+        "quote": "€3,500"
+      },
+      "currency": {
+        "value": "EUR",
+        "quote": "€3,500"
+      },
+      "feeBasis": {
+        "value": "plus_plus",
+        "quote": "flights + hotel + ground on us"
+      },
+      "versusTerms": {
+        "value": "70% of net door after costs, whichever is higher",
+        "quote": "vs 70% of net door after costs, whichever is higher"
+      },
+      "bookingFee": {
+        "value": "10% paid by promoter on top",
+        "quote": "10% paid by promoter on top"
+      },
+      "deposit": {
+        "value": "50% on contract signature, balance by bank transfer 7 days after the show",
+        "quote": "50% on contract signature, balance by bank transfer 7 days after the show"
+      },
+      "paymentTerms": {
+        "value": "50% on contract signature, balance by bank transfer 7 days after the show",
+        "quote": "50% on contract signature, balance by bank transfer 7 days after the show"
+      },
+      "flights": {
+        "value": "promoter books flights from AMS",
+        "quote": "we book flights from AMS"
+      },
+      "hotel": {
+        "value": "2 nights, 1 room",
+        "quote": "2 nights, 1 room"
+      },
+      "ground": {
+        "value": "ground on us",
+        "quote": "ground on us"
+      },
+      "hospitality": {
+        "value": "dinner for 2, rider as per tech rider, +4 guest list",
+        "quote": "dinner for 2, rider as per tech rider, +4 guest list"
+      },
+      "radius": {
+        "value": null,
+        "quote": null
+      },
+      "exclusivity": {
+        "value": null,
+        "quote": null
+      },
+      "announcementDate": {
+        "value": "2027-02-01",
+        "quote": "announce on 1 February"
+      },
+      "holdType": {
+        "value": "first_hold",
+        "quote": "Can you hold the date for us until Friday?"
+      },
+      "offerExpiry": {
+        "value": null,
+        "quote": null
+      },
+      "promoterName": {
+        "value": "Mara Lindqvist",
+        "quote": "Mara Lindqvist"
+      },
+      "promoterCompany": {
+        "value": "Halbtakt Kollektiv",
+        "quote": "Halbtakt Kollektiv"
+      },
+      "promoterEmail": {
+        "value": "mara@halbtakt-kollektiv.de",
+        "quote": "mara@halbtakt-kollektiv.de"
+      },
+      "watchOuts": []
+    },
+    "reply": "Thank you, Mara. We confirm Irmin Vale for Kesselwerk Nights on 13 Mar 2027 in Leipzig, closing set 03:00‑06:00, €3,500 fee (plus‑plus), 70% net door split, 10% booking fee, 50% deposit, flights from AMS, 2‑night hotel, ground transport, dinner for 2, rider and 4 guest list, announcement by 01 Feb 2027, 1st hold.\n\nPlease provide:\n- Desired radius clause (distance and time window)\n- Validity period for the offer/hold\n\n[Your name]"
+  },
+  {
+    "id": "lyon",
+    "title": "Promoter email · FR",
+    "blurb": "All-in, set runs past curfew",
+    "email": "Salut Inès,\n\nOn organise une soirée Minuit Sec au Bateau Lune à Lyon le vendredi 23 avril et on aimerait beaucoup booker NOCTRA pour un set de 2h, de 01h30 à 03h30. La jauge est de 450 personnes.\n\nOn peut proposer 1 800 € all-in (transport et hôtel compris côté artiste). Attention, la mairie nous impose une fermeture à 3h cette saison.\n\nPas de clause de radius de notre côté, mais on préférerait que l'annonce se fasse en exclusivité début mars.\n\nGuest list +2, repas sur place.\nPaiement le soir même en espèces ou virement sous 30 jours, comme vous préférez.\n\nDis-moi si c'est jouable, on a besoin d'une réponse avant le 15 janvier.\n\nBises,\nThéo Garnier\nCollectif Minuit Sec",
+    "memo": {
+      "language": "fr",
+      "artist": {
+        "value": "NOCTRA",
+        "quote": "booker NOCTRA"
+      },
+      "eventName": {
+        "value": "Minuit Sec",
+        "quote": "soirée Minuit Sec"
+      },
+      "date": {
+        "value": "2027-04-23",
+        "quote": "vendredi 23 avril"
+      },
+      "city": {
+        "value": "Lyon",
+        "quote": "Lyon"
+      },
+      "country": {
+        "value": "France",
+        "quote": "Lyon"
+      },
+      "venue": {
+        "value": "Bateau Lune",
+        "quote": "Bateau Lune"
+      },
+      "capacity": {
+        "value": 450,
+        "quote": "jauge est de 450 personnes"
+      },
+      "setTime": {
+        "value": "01:30-03:30",
+        "quote": "de 01h30 à 03h30"
+      },
+      "setLength": {
+        "value": "2h",
+        "quote": "set de 2h"
+      },
+      "billing": {
+        "value": null,
+        "quote": null
+      },
+      "dealType": {
+        "value": "flat",
+        "quote": null
+      },
+      "feeAmount": {
+        "value": 1800,
+        "quote": "1 800 € all-in"
+      },
+      "currency": {
+        "value": "EUR",
+        "quote": "1 800 €"
+      },
+      "feeBasis": {
+        "value": "all_in",
+        "quote": "all-in (transport et hôtel compris côté artiste)"
+      },
+      "versusTerms": {
+        "value": null,
+        "quote": null
+      },
+      "bookingFee": {
+        "value": null,
+        "quote": null
+      },
+      "deposit": {
+        "value": null,
+        "quote": null
+      },
+      "paymentTerms": {
+        "value": "Paiement le soir même en espèces ou virement sous 30 jours, comme vous préférez.",
+        "quote": "Paiement le soir même en espèces ou virement sous 30 jours, comme vous préférez."
+      },
+      "flights": {
+        "value": null,
+        "quote": null
+      },
+      "hotel": {
+        "value": null,
+        "quote": null
+      },
+      "ground": {
+        "value": null,
+        "quote": null
+      },
+      "hospitality": {
+        "value": "Guest list +2, repas sur place.",
+        "quote": "Guest list +2, repas sur place."
+      },
+      "radius": {
+        "value": null,
+        "quote": "Pas de clause de radius de notre côté"
+      },
+      "exclusivity": {
+        "value": null,
+        "quote": "préférerions que l'annonce se fasse en exclusivité début mars"
+      },
+      "announcementDate": {
+        "value": null,
+        "quote": "exclusivité début mars"
+      },
+      "holdType": {
+        "value": "offer",
+        "quote": null
+      },
+      "offerExpiry": {
+        "value": "2027-01-15",
+        "quote": "on a besoin d'une réponse avant le 15 janvier"
+      },
+      "promoterName": {
+        "value": "Théo Garnier",
+        "quote": "Théo Garnier"
+      },
+      "promoterCompany": {
+        "value": "Collectif Minuit Sec",
+        "quote": "Collectif Minuit Sec"
+      },
+      "promoterEmail": {
+        "value": null,
+        "quote": null
+      },
+      "watchOuts": [
+        {
+          "issue": "The venue curfew at 3:00 conflicts with the requested set ending at 03:30.",
+          "quote": "Attention, la mairie nous impose une fermeture à 3h cette saison."
+        },
+        {
+          "issue": "Payment method is ambiguous (cash on the night or bank transfer within 30 days).",
+          "quote": "Paiement le soir même en espèces ou virement sous 30 jours, comme vous préférez."
+        },
+        {
+          "issue": "Exclusivity announcement date is vague ('début mars').",
+          "quote": "préférerions que l'annonce se fasse en exclusivité début mars"
+        }
+      ]
+    },
+    "reply": "Merci, Théo, pour votre proposition. Nous confirmons : NOCTRA, Minuit Sec, 23 avril 2027, Bateau Lune (Lyon, 450 pers.), set 01:30‑03:30 (2 h), fee 1 800 € all‑in, paiement le soir même en espèces ou virement sous 30 jours, hospitality guest‑list +2, repas sur place, offre valable jusqu’au 15 janv. 2027.  \n\nPoints manquants :\n- Clause de rayon (distance et créneau horaire)\n- Montant du dépôt et date d’échéance\n\nClarifications nécessaires :\n- Le couvre‑feu du lieu à 03 h contredit la fin du set à 03 30\n- Préciser le mode de paiement préféré (espèces le soir ou virement sous 30 jours)\n- Date exacte d’annonce de l’événement (début mars ?)  \n\n[Your name]"
+  },
+  {
+    "id": "vienna",
+    "title": "Forwarded thread · DE/EN",
+    "blurb": "Fee changed twice, which one counts?",
+    "email": "---------- Forwarded message ---------\nFrom: Lukas Brenner <lukas@raumzeit-events.at>\nDate: Tue, 8 Dec 2026\nSubject: Re: Re: Anfrage Lua Dessein – Raumzeit Wien\n\nHi Sofia,\n\nok deal, we can go up to 2.200 EUR. Everything else as in my first mail. Set 00:30-02:30 stays.\n\nLG Lukas\n\n> On Mon, 7 Dec 2026, Sofia Reyes (Parallax Booking) wrote:\n> Thanks Lukas. For a Saturday in Vienna Lua is at 2.500 EUR plus travel. Could you meet us closer to that?\n>\n>> On Fri, 4 Dec 2026, Lukas Brenner wrote:\n>> Hallo Sofia,\n>> wir würden gerne Lua Dessein für Raumzeit am Samstag, 6. Februar buchen. Location: Werk Neun, Wien, Kapazität 600.\n>> Angebot: 1.800 EUR zzgl. Flug, Hotel (1 Nacht) und Transfers.\n>> Keine Gigs im Umkreis von 150 km, 4 Wochen vorher und 2 Wochen nachher.\n>> Bitte bis 18. Dezember bestätigen.",
+    "memo": {
+      "language": "de",
+      "artist": {
+        "value": "Lua Dessein",
+        "quote": "wir würden gerne Lua Dessein für Raumzeit am Samstag, 6. Februar buchen."
+      },
+      "eventName": {
+        "value": null,
+        "quote": null
+      },
+      "date": {
+        "value": "2027-02-06",
+        "quote": "Samstag, 6. Februar"
+      },
+      "city": {
+        "value": "Vienna",
+        "quote": "Vienna"
+      },
+      "country": {
+        "value": "Austria",
+        "quote": "Wien"
+      },
+      "venue": {
+        "value": "Werk Neun",
+        "quote": "Location: Werk Neun"
+      },
+      "capacity": {
+        "value": 600,
+        "quote": "Kapazität 600"
+      },
+      "setTime": {
+        "value": "00:30-02:30",
+        "quote": "Set 00:30-02:30 stays."
+      },
+      "setLength": {
+        "value": "2h",
+        "quote": "Set 00:30-02:30 stays."
+      },
+      "billing": {
+        "value": null,
+        "quote": null
+      },
+      "dealType": {
+        "value": "flat",
+        "quote": null
+      },
+      "feeAmount": {
+        "value": 2200,
+        "quote": "ok deal, we can go up to 2.200 EUR."
+      },
+      "currency": {
+        "value": "EUR",
+        "quote": "2.200 EUR"
+      },
+      "feeBasis": {
+        "value": "plus_plus",
+        "quote": "Angebot: 1.800 EUR zzgl. Flug, Hotel (1 Nacht) und Transfers."
+      },
+      "versusTerms": {
+        "value": null,
+        "quote": null
+      },
+      "bookingFee": {
+        "value": null,
+        "quote": null
+      },
+      "deposit": {
+        "value": null,
+        "quote": null
+      },
+      "paymentTerms": {
+        "value": null,
+        "quote": null
+      },
+      "flights": {
+        "value": "promoter pays flights",
+        "quote": "zzgl. Flug"
+      },
+      "hotel": {
+        "value": "promoter pays 1 night hotel",
+        "quote": "Hotel (1 Nacht)"
+      },
+      "ground": {
+        "value": "promoter provides transfers",
+        "quote": "Transfers"
+      },
+      "hospitality": {
+        "value": null,
+        "quote": null
+      },
+      "radius": {
+        "value": "150 km, 4 weeks before and 2 weeks after",
+        "quote": "Keine Gigs im Umkreis von 150 km, 4 Wochen vorher und 2 Wochen nachher."
+      },
+      "exclusivity": {
+        "value": null,
+        "quote": null
+      },
+      "announcementDate": {
+        "value": null,
+        "quote": null
+      },
+      "holdType": {
+        "value": "offer",
+        "quote": "ok deal, we can go up to 2.200 EUR."
+      },
+      "offerExpiry": {
+        "value": "2026-12-18",
+        "quote": "Bitte bis 18. Dezember bestätigen."
+      },
+      "promoterName": {
+        "value": "Lukas Brenner",
+        "quote": "From: Lukas Brenner <lukas@raumzeit-events.at>"
+      },
+      "promoterCompany": {
+        "value": null,
+        "quote": null
+      },
+      "promoterEmail": {
+        "value": "lukas@raumzeit-events.at",
+        "quote": "lukas@raumzeit-events.at"
+      },
+      "watchOuts": [
+        {
+          "issue": "The fee was increased from 1.800 EUR in the earlier email to 2.200 EUR in the latest email; ensure the updated amount is applied.",
+          "quote": "ok deal, we can go up to 2.200 EUR."
+        },
+        {
+          "issue": "The fee basis relies on the earlier email’s wording; confirm that the promoter indeed covers flights, hotel and transfers as stated.",
+          "quote": "Angebot: 1.800 EUR zzgl. Flug, Hotel (1 Nacht) und Transfers."
+        },
+        {
+          "issue": "The date “6. Februar” is interpreted as the next occurrence after the email date (8 Dec 2026), i.e., 2027‑02‑06.",
+          "quote": "Samstag, 6. Februar"
+        }
+      ]
+    },
+    "reply": "Vielen Dank, Lukas. Wir bestätigen: Lua Dessein, 6. Februar 2027, Werk Neun Wien, 600 Plätze, Set 00:30‑02:30 (2 h), Honorar €2.200 plus‑plus, Flüge, 1‑Nacht‑Hotel und Transfers vom Promoter gestellt, Radius 150 km, 4 Wochen vorher/2 Wochen nachher, Angebot gültig bis 18.12.2026.  \n\nBitte noch klären:  \n- Höhe und Fälligkeit der Anzahlung  \n- Zahlungsmodalitäten und Termin für Restzahlung  \n- Zeitpunkt der offiziellen Ankündigung  \n- Hospitality: Gästeliste, Abendessen, Getränke  \n- Bestätigung des aktualisierten Honorars von €2.200  \n- Bestätigung, dass Flüge, Hotel und Transfers wie angegeben übernommen werden  \n- Bestätigung des Datums 06.02.2027  \n\n[Your name]"
+  }
+]

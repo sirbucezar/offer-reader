@@ -1,0 +1,1925 @@
+{
+  "summary": {
+    "model": "openai/gpt-oss-120b",
+    "ranAt": "2026-12-11T16:15:57.520Z",
+    "cases": 25,
+    "errors": 11,
+    "structuredAccuracy": 99.3,
+    "presenceAccuracy": 100,
+    "missingTerms": {
+      "precision": 100,
+      "recall": 100
+    },
+    "unverifiedQuoteRate": 1.2,
+    "trapsCaught": "3/3",
+    "medianMs": 3529,
+    "medianInputTokens": 3685,
+    "medianOutputTokens": 1327,
+    "byLanguage": {
+      "en": 99.4,
+      "fr": 100,
+      "de": 100,
+      "es": null,
+      "nl": null
+    },
+    "perField": {
+      "artist": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "date": {
+        "ok": 13,
+        "n": 14,
+        "pct": 92.9
+      },
+      "city": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "venue": {
+        "ok": 11,
+        "n": 11,
+        "pct": 100
+      },
+      "capacity": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "setTime": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "dealType": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "feeAmount": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "currency": {
+        "ok": 13,
+        "n": 13,
+        "pct": 100
+      },
+      "feeBasis": {
+        "ok": 13,
+        "n": 13,
+        "pct": 100
+      },
+      "holdType": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "flights": {
+        "ok": 7,
+        "n": 7,
+        "pct": 100
+      },
+      "hotel": {
+        "ok": 11,
+        "n": 11,
+        "pct": 100
+      },
+      "ground": {
+        "ok": 8,
+        "n": 8,
+        "pct": 100
+      },
+      "radius": {
+        "ok": 14,
+        "n": 14,
+        "pct": 100
+      },
+      "deposit": {
+        "ok": 12,
+        "n": 12,
+        "pct": 100
+      },
+      "offerExpiry": {
+        "ok": 8,
+        "n": 8,
+        "pct": 100
+      },
+      "versusTerms": {
+        "ok": 4,
+        "n": 4,
+        "pct": 100
+      },
+      "bookingFee": {
+        "ok": 2,
+        "n": 2,
+        "pct": 100
+      },
+      "paymentTerms": {
+        "ok": 3,
+        "n": 3,
+        "pct": 100
+      },
+      "announcementDate": {
+        "ok": 2,
+        "n": 2,
+        "pct": 100
+      },
+      "setLength": {
+        "ok": 1,
+        "n": 1,
+        "pct": 100
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "en-01-flat-plusplus",
+      "lang": "en",
+      "kind": "formal",
+      "ms": 3934,
+      "inputTokens": 3727,
+      "outputTokens": 1260,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Kael Ostra",
+          "want": "Kael Ostra"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-02-20",
+          "want": "2027-02-20"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Rotterdam",
+          "want": "Rotterdam"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Tunnelwerk",
+          "want": "Tunnelwerk"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 1200,
+          "want": 1200
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "02:00-05:00",
+          "want": "02:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 4000,
+          "want": 4000
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "flights",
+          "want": "present",
+          "got": "covered by us",
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "1 night, covered by us",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "all ground transport covered by us",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "present",
+          "got": "no Benelux shows 6 weeks prior, 2 weeks after",
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "present",
+          "got": "50% upon signing",
+          "ok": true
+        },
+        {
+          "field": "offerExpiry",
+          "want": "present",
+          "got": "2026-12-18",
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 19,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "en-02-casual-short",
+      "lang": "en",
+      "kind": "casual",
+      "ms": 3195,
+      "inputTokens": 3651,
+      "outputTokens": 1327,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Sela Moor",
+          "want": "Sela Moor"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-03-27",
+          "want": "2027-03-27"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Glasgow",
+          "want": "Glasgow"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 300,
+          "want": 300
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": [
+            "flat",
+            null
+          ]
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 900,
+          "want": 900
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "GBP",
+          "want": "GBP"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": null,
+          "want": [
+            null,
+            "plus_plus",
+            "landed"
+          ]
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "covered by promoter",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "offerExpiry",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 15,
+        "unverified": 0,
+        "approx": 2
+      }
+    },
+    {
+      "id": "en-03-versus",
+      "lang": "en",
+      "kind": "formal",
+      "ms": 3463,
+      "inputTokens": 3739,
+      "outputTokens": 1465,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Odalys Venn",
+          "want": "Odalys Venn"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-05-15",
+          "want": "2027-05-15"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Bristol",
+          "want": "Bristol"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Lakehouse Warehouse",
+          "want": "Lakehouse Warehouse"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 1500,
+          "want": 1500
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "03:00-05:00",
+          "want": "03:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "versus",
+          "want": "versus"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 2500,
+          "want": 2500
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "GBP",
+          "want": "GBP"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "versusTerms",
+          "want": "present",
+          "got": "80% of net door after agreed costs (break point approx. 1,100 tickets at £18)",
+          "ok": true
+        },
+        {
+          "field": "flights",
+          "want": "present",
+          "got": "flights from Berlin",
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "2 nights at a hotel near the venue",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "transfers",
+          "ok": true
+        },
+        {
+          "field": "bookingFee",
+          "want": "present",
+          "got": "10% on top, paid by us",
+          "ok": true
+        },
+        {
+          "field": "paymentTerms",
+          "want": "present",
+          "got": "Balance paid by transfer within 5 working days after the show",
+          "ok": true
+        },
+        {
+          "field": "announcementDate",
+          "want": "present",
+          "got": "15 March",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 23,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "en-04-thread-fee",
+      "lang": "en",
+      "kind": "thread",
+      "ms": 5527,
+      "inputTokens": 3738,
+      "outputTokens": 1112,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Tomasz Hale",
+          "want": "Tomasz Hale"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-04-03",
+          "want": "2027-04-03"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Prague",
+          "want": "Prague"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Pulsar",
+          "want": "Pulsar"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 800,
+          "want": 800
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "01:00-03:00",
+          "want": "01:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 3000,
+          "want": 3000
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": [
+            "confirmed",
+            "offer"
+          ]
+        }
+      ],
+      "presence": [
+        {
+          "field": "flights",
+          "want": "present",
+          "got": "promoter pays flights",
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "promoter pays hotel",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "promoter pays ground transport",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "present",
+          "got": "no shows within Czech for 3 months before",
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 18,
+        "unverified": 0,
+        "approx": 0
+      },
+      "trap": {
+        "caught": true,
+        "watchOuts": [
+          "Multiple fee amounts are mentioned in the thread (€2,500, €3,500, €3,000)."
+        ]
+      }
+    },
+    {
+      "id": "en-05-door-split",
+      "lang": "en",
+      "kind": "casual",
+      "ms": 5211,
+      "inputTokens": 3668,
+      "outputTokens": 1097,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Mira Kade",
+          "want": "Mira Kade"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-04-10",
+          "want": "2027-04-10"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Leeds",
+          "want": "Leeds"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 400,
+          "want": 400
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "23:00-01:00",
+          "want": "23:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "door_split",
+          "want": "door_split"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "versusTerms",
+          "want": "present",
+          "got": "60% of door after costs",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "offerExpiry",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 12,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "en-06-festival-allin",
+      "lang": "en",
+      "kind": "formal",
+      "ms": 4229,
+      "inputTokens": 3761,
+      "outputTokens": 1777,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Velvet Static (live)",
+          "want": "Velvet Static"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-08-14",
+          "want": "2027-08-14"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Ghent",
+          "want": "Ghent"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Driftwood Festival",
+          "want": [
+            "Driftwood Festival",
+            "main stage"
+          ]
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 5000,
+          "want": 5000
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "21:00-22:15",
+          "want": "21:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 6000,
+          "want": 6000
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "all_in",
+          "want": "all_in"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "deposit",
+          "want": "present",
+          "got": "30% deposit on contract, remaining 70% 14 days after the festival",
+          "ok": true
+        },
+        {
+          "field": "paymentTerms",
+          "want": "present",
+          "got": "30% deposit on contract, remaining 70% 14 days after the festival",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "present",
+          "got": "no shows in Belgium or the Netherlands between 1 June and 30 September",
+          "ok": true
+        },
+        {
+          "field": "announcementDate",
+          "want": "present",
+          "got": "2027-03-01",
+          "ok": true
+        },
+        {
+          "field": "offerExpiry",
+          "want": "present",
+          "got": "2026-12-25",
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 24,
+        "unverified": 1,
+        "approx": 0
+      }
+    },
+    {
+      "id": "en-07-notes",
+      "lang": "en",
+      "kind": "notes",
+      "ms": 3372,
+      "inputTokens": 3656,
+      "outputTokens": 1201,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Juno Akari",
+          "want": "Juno Akari"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-06-05",
+          "want": "2027-06-05"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Basel",
+          "want": "Basel"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Fabrikhalle 3",
+          "want": "Fabrikhalle 3"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 700,
+          "want": 700
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "01:30-03:30",
+          "want": "01:30"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": [
+            "flat",
+            null
+          ]
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 2800,
+          "want": 2800
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "CHF",
+          "want": "CHF"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "first_hold",
+          "want": [
+            "first_hold",
+            "offer"
+          ]
+        }
+      ],
+      "presence": [
+        {
+          "field": "offerExpiry",
+          "want": "present",
+          "got": "2026-12-20",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 15,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "en-08-currency-trap",
+      "lang": "en",
+      "kind": "casual",
+      "ms": 6002,
+      "inputTokens": 3669,
+      "outputTokens": 1434,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Rhea Calloway",
+          "want": "Rhea Calloway"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-05-22",
+          "want": "2027-05-22"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Manchester",
+          "want": "Manchester"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Halo Rooms",
+          "want": "Halo Rooms"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 650,
+          "want": 650
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "00:00-02:00",
+          "want": "00:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 2000,
+          "want": 2000
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": null,
+          "want": [
+            null,
+            "GBP",
+            "EUR"
+          ]
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "deposit",
+          "want": "present",
+          "got": "25% on signing",
+          "ok": true
+        },
+        {
+          "field": "flights",
+          "want": "present",
+          "got": "promoter pays flights",
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "promoter pays hotel",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "promoter pays ground",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 17,
+        "unverified": 0,
+        "approx": 0
+      },
+      "trap": {
+        "caught": true,
+        "watchOuts": [
+          "Currency not definitively agreed; could be GBP or EUR."
+        ]
+      }
+    },
+    {
+      "id": "en-09-curfew-trap",
+      "lang": "en",
+      "kind": "casual",
+      "ms": 3520,
+      "inputTokens": 3685,
+      "outputTokens": 1160,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Saoirse Leman",
+          "want": "Saoirse Leman"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-01-29",
+          "want": "2027-01-29"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Dublin",
+          "want": "Dublin"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Canal Club",
+          "want": "Canal Club"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 550,
+          "want": 550
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "00:30-03:30",
+          "want": "00:30"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 1500,
+          "want": 1500
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "landed",
+          "want": "landed"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "promoter pays",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "promoter pays",
+          "ok": true
+        },
+        {
+          "field": "offerExpiry",
+          "want": "present",
+          "got": "2026-12-22",
+          "ok": true
+        },
+        {
+          "field": "setLength",
+          "want": "present",
+          "got": "3h",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 18,
+        "unverified": 0,
+        "approx": 1
+      },
+      "trap": {
+        "caught": true,
+        "watchOuts": [
+          "Set end time (03:30) exceeds the venue's hard 3am curfew."
+        ]
+      }
+    },
+    {
+      "id": "en-10-hold-only",
+      "lang": "en",
+      "kind": "formal",
+      "ms": 2613,
+      "inputTokens": 3668,
+      "outputTokens": 1003,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Anouk Ferré",
+          "want": "Anouk Ferré"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-06-12",
+          "want": "2027-06-12"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Antwerp",
+          "want": "Antwerp"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Lumen",
+          "want": "Lumen"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 900,
+          "want": 900
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": null,
+          "want": null
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "first_hold",
+          "want": "first_hold"
+        }
+      ],
+      "presence": [
+        {
+          "field": "offerExpiry",
+          "want": "present",
+          "got": "2026-12-31",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "flights",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 9,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "en-11-second-hold",
+      "lang": "en",
+      "kind": "casual",
+      "ms": 3640,
+      "inputTokens": 3668,
+      "outputTokens": 1558,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Teo Marsh",
+          "want": "Teo Marsh"
+        },
+        {
+          "field": "date",
+          "ok": false,
+          "got": "2032-02-13",
+          "want": "2027-02-13"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Brighton",
+          "want": "Brighton"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Vault Nine",
+          "want": "Vault Nine"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 300,
+          "want": 300
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "01:00-03:00",
+          "want": "01:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 1200,
+          "want": 1200
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "GBP",
+          "want": "GBP"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": [
+            null,
+            "plus_plus",
+            "landed"
+          ]
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "second_hold",
+          "want": "second_hold"
+        }
+      ],
+      "presence": [
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "hotel",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "ground",
+          "ok": true
+        },
+        {
+          "field": "bookingFee",
+          "want": "present",
+          "got": "10% booking fee on top",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 17,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "fr-01-versus",
+      "lang": "fr",
+      "kind": "formal",
+      "ms": 3458,
+      "inputTokens": 3748,
+      "outputTokens": 1431,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Maëlle Orsini",
+          "want": "Maëlle Orsini"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-03-06",
+          "want": "2027-03-06"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Marseille",
+          "want": "Marseille"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Cabanon Rouge",
+          "want": "Cabanon Rouge"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 600,
+          "want": 600
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "02:00-05:00",
+          "want": "02:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "versus",
+          "want": "versus"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 2000,
+          "want": 2000
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "versusTerms",
+          "want": "present",
+          "got": "70% of net receipt, higher of fee or percentage",
+          "ok": true
+        },
+        {
+          "field": "flights",
+          "want": "present",
+          "got": "Vols à notre charge",
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "1 nuit, à notre charge",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "transferts à notre charge",
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "present",
+          "got": "30% at signature",
+          "ok": true
+        },
+        {
+          "field": "paymentTerms",
+          "want": "present",
+          "got": "balance by bank transfer within 15 days",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "present",
+          "got": "200 km, 4 weeks before and 2 weeks after",
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 23,
+        "unverified": 0,
+        "approx": 0
+      }
+    },
+    {
+      "id": "fr-02-casual-allin",
+      "lang": "fr",
+      "kind": "casual",
+      "ms": 2299,
+      "inputTokens": 3668,
+      "outputTokens": 1036,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Oren Vasko",
+          "want": "Oren Vasko"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-01-16",
+          "want": "2027-01-16"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Bordeaux",
+          "want": "Bordeaux"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 250,
+          "want": 250
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "01:00-03:00",
+          "want": "01:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "flat",
+          "want": "flat"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 800,
+          "want": 800
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "all_in",
+          "want": "all_in"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "radius",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "absent",
+          "got": null,
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 18,
+        "unverified": 1,
+        "approx": 2
+      }
+    },
+    {
+      "id": "fr-03-thread",
+      "lang": "fr",
+      "kind": "thread",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196533, Requested 5440. Please "
+    },
+    {
+      "id": "fr-04-festival",
+      "lang": "fr",
+      "kind": "formal",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196180, Requested 5387. Please "
+    },
+    {
+      "id": "de-01-versus",
+      "lang": "de",
+      "kind": "formal",
+      "ms": 3529,
+      "inputTokens": 3751,
+      "outputTokens": 1424,
+      "structured": [
+        {
+          "field": "artist",
+          "ok": true,
+          "got": "Henrike Saal",
+          "want": "Henrike Saal"
+        },
+        {
+          "field": "date",
+          "ok": true,
+          "got": "2027-03-27",
+          "want": "2027-03-27"
+        },
+        {
+          "field": "city",
+          "ok": true,
+          "got": "Hamburg",
+          "want": "Hamburg"
+        },
+        {
+          "field": "venue",
+          "ok": true,
+          "got": "Tiefgarage",
+          "want": "Tiefgarage"
+        },
+        {
+          "field": "capacity",
+          "ok": true,
+          "got": 1000,
+          "want": 1000
+        },
+        {
+          "field": "setTime",
+          "ok": true,
+          "got": "03:00-06:00",
+          "want": "03:00"
+        },
+        {
+          "field": "dealType",
+          "ok": true,
+          "got": "versus",
+          "want": "versus"
+        },
+        {
+          "field": "feeAmount",
+          "ok": true,
+          "got": 3000,
+          "want": 3000
+        },
+        {
+          "field": "currency",
+          "ok": true,
+          "got": "EUR",
+          "want": "EUR"
+        },
+        {
+          "field": "feeBasis",
+          "ok": true,
+          "got": "plus_plus",
+          "want": "plus_plus"
+        },
+        {
+          "field": "holdType",
+          "ok": true,
+          "got": "offer",
+          "want": "offer"
+        }
+      ],
+      "presence": [
+        {
+          "field": "versusTerms",
+          "want": "present",
+          "got": "75% of net revenue, whichever is higher",
+          "ok": true
+        },
+        {
+          "field": "flights",
+          "want": "present",
+          "got": "promoter pays flights",
+          "ok": true
+        },
+        {
+          "field": "hotel",
+          "want": "present",
+          "got": "promoter pays hotel (2 nights)",
+          "ok": true
+        },
+        {
+          "field": "ground",
+          "want": "present",
+          "got": "promoter pays transfers",
+          "ok": true
+        },
+        {
+          "field": "radius",
+          "want": "present",
+          "got": "100 km, 6 weeks before and 3 weeks after",
+          "ok": true
+        },
+        {
+          "field": "deposit",
+          "want": "present",
+          "got": "50% upon contract signing",
+          "ok": true
+        },
+        {
+          "field": "offerExpiry",
+          "want": "present",
+          "got": "2026-12-20",
+          "ok": true
+        }
+      ],
+      "quotes": {
+        "checked": 22,
+        "unverified": 1,
+        "approx": 0
+      }
+    },
+    {
+      "id": "de-02-casual",
+      "lang": "de",
+      "kind": "casual",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199648, Requested 3866. Please "
+    },
+    {
+      "id": "de-03-thread-date",
+      "lang": "de",
+      "kind": "thread",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199295, Requested 4903. Please "
+    },
+    {
+      "id": "de-04-festival-chf",
+      "lang": "de",
+      "kind": "formal",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198942, Requested 3936. Please "
+    },
+    {
+      "id": "es-01-plusplus",
+      "lang": "es",
+      "kind": "formal",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198590, Requested 4059. Please "
+    },
+    {
+      "id": "es-02-casual-versus",
+      "lang": "es",
+      "kind": "casual",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198237, Requested 3923. Please "
+    },
+    {
+      "id": "es-03-deposit-trap",
+      "lang": "es",
+      "kind": "casual",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197884, Requested 3963. Please "
+    },
+    {
+      "id": "nl-01-formal",
+      "lang": "nl",
+      "kind": "formal",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197531, Requested 3971. Please "
+    },
+    {
+      "id": "nl-02-casual-versus",
+      "lang": "nl",
+      "kind": "casual",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197179, Requested 3912. Please "
+    },
+    {
+      "id": "nl-03-thread-confirmed",
+      "lang": "nl",
+      "kind": "thread",
+      "ms": 0,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "structured": [],
+      "presence": [],
+      "quotes": {
+        "checked": 0,
+        "unverified": 0,
+        "approx": 0
+      },
+      "error": "Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m9jtty10ekh9vn053pej9rp7` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 196826, Requested 3925. Please "
+    }
+  ]
+}
